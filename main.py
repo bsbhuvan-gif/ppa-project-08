@@ -108,3 +108,35 @@ while running:
             else: S["robot"] = S["path"][S["idx"]]
     screen.fill(WHITE); grid(); panel(); pygame.display.flip()
 pygame.quit()`
+#Disha – Frontend Setup and BFS Algorithm
+
+#I worked on the first part of the project, starting with the basic setup of the AI Robot Navigation Simulator.
+
+#I imported the required Python libraries, such as Pygame, Heapq, Time and Deque. I initialized Pygame and created the simulation window with its title, screen size and clock.
+
+#I also defined the grid size, number of rows and columns, colours, starting position, goal position and default obstacles.
+
+#After that, I created the reset function, which clears the previous path, explored cells and robot position and brings the simulation back to its initial state.
+
+#I then worked on the neighbour function. It checks the four possible directions – left, right, up and down – and makes sure the robot does not move outside the grid or into an obstacle.
+
+#I also created the path reconstruction function, which traces the path from the goal back to the starting point.
+
+#Finally, I implemented the BFS (Breadth-First Search) algorithm. BFS uses a queue to explore the neighbouring cells level by level. It finds the shortest path in terms of the number of movements when all movements have equal cost.
+
+#It also keeps track of the explored cells and reconstructs the final path from the starting point to the goal.
+
+
+#Bhuvan – A* Algorithm and Simulation Logic
+
+#I worked on the second part of the project, which mainly handles the A* algorithm, path calculation, robot movement and simulation controls.
+
+#First, I implemented the A* algorithm. It uses a priority queue and the Manhattan distance heuristic to find an efficient path towards the goal. It calculates the movement cost and estimated remaining distance to decide which cell to explore next.
+
+#I also created the calculation function, which runs the selected algorithm and records the path, explored cells, number of steps and execution time.
+
+#Next, I implemented the start function, which calculates the path and starts the robot movement. I also added the comparison function to compare BFS and A* based on steps, explored cells and execution time.
+
+#I created the pause and resume functions to control the robot movement and the algorithm selection function to switch between BFS and A*.
+
+#Finally, I worked on the grid display, comparison panel, buttons, mouse and keyboard controls and the main simulation loop. These functions display the results and animate the robot step by step until it reaches the goal.
