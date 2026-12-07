@@ -400,7 +400,7 @@ with right:
 #I set up the page layout and title, then built the sidebar where the user picks BFS or A*, enters a row and column, and clicks the add, remove or reset buttons. 
 #I also wrote the draw_grid function, which turns the grid data into a coloured table. Each cell gets its own colour and symbol, so the start, goal, obstacles, robot, path, explored cells and LiDAR scanned area are all easy to tell apart.  
 #On the main screen I built the Find Path button, the legend, the Scan with LiDAR button that lists the obstacles it detects, and the Move Robot button, which animates the robot step by step along the path while scanning at each position.
-#The right side of the dashboard is also theirs. 
+#I also built the right side of the dashboard. 
 #It shows the performance numbers for the chosen algorithm and the BFS vs A* comparison, with a table, a bar chart of explored cells and a button to download the results as a CSV file.
 
 #Vasanth Kumar:
