@@ -403,7 +403,7 @@ with right:
 #The right side of the dashboard is also theirs. 
 #It shows the performance numbers for the chosen algorithm and the BFS vs A* comparison, with a table, a bar chart of explored cells and a button to download the results as a CSV file.
 
-"Vasanth Kumar:
+""Vasanth Kumar:
 I worked on the logic side of the project, everything that happens behind the screen.
 I started by setting up the basics of the program: the size of the grid, the start and goal positions, the default obstacles and the LiDAR range.
 I also set up the session state, which lets the app remember the obstacles, results and robot position every time a button is clicked. 
@@ -413,4 +413,4 @@ The biggest part of My work is the find_path function, which has both the BFS an
 BFS searches layer by layer using a queue, while A* uses a priority queue and a distance estimate to move toward the goal faster. 
 Both rebuild the final path from the goal back to the start and return the path, the explored cells, the number of steps and the time taken. 
 I also wrote the lidar_scan function. 
-It checks eight directions around the robot up to five cells away, marks the cells it scanned, and stops a direction as soon as it hits an obstacle, like a real sensor would."
+It checks eight directions around the robot up to five cells away, marks the cells it scanned, and stops a direction as soon as it hits an obstacle, like a real sensor would.""
